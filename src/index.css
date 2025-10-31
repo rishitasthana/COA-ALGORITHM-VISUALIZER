@@ -1,0 +1,97 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 
+  💙 Tailwind Design System — Blue Theme
+  All colors use HSL format.
+*/
+
+@layer base {
+  :root {
+    --background: 220 26% 8%;
+    --foreground: 210 40% 98%;
+
+    --card: 220 20% 12%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 220 20% 12%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 210 90% 55%;
+    --primary-foreground: 220 26% 8%;
+
+    --secondary: 220 20% 18%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 220 20% 18%;
+    --muted-foreground: 210 20% 65%;
+
+    --accent: 210 90% 55%;
+    --accent-foreground: 220 26% 8%;
+
+    --destructive: 0 70% 58%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 220 20% 20%;
+    --input: 220 20% 18%;
+    --ring: 210 90% 55%;
+
+    --radius: 0.75rem;
+
+    /* Operation colors */
+    --op-add: 142 76% 56%;
+    --op-subtract: 0 70% 58%;
+    --op-shift: 217 91% 60%;
+    --op-booth: 45 93% 58%;
+
+    /* Register highlight */
+    --register-active: 210 90% 55%;
+    --register-bg: 220 18% 14%;
+
+    /* Glow effects */
+    --glow-primary: 210 90% 55%;
+    --glow-add: 142 76% 56%;
+    --glow-subtract: 0 70% 58%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* 💙 Contributor line styling */
+.contributor-line {
+  position: relative;
+  text-align: center;
+  color: hsl(var(--muted-foreground));
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+}
+
+.contributor-line::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 100%;
+  height: 1px;
+  background-color: hsl(var(--border));
+  z-index: 0;
+}
+
+.contributor-line span {
+  position: relative;
+  background-color: hsl(var(--background));
+  padding: 0 1rem;
+  z-index: 1;
+  font-size: 0.9rem;
+  letter-spacing: 0.5px;
+  color: hsl(var(--foreground));
+}
