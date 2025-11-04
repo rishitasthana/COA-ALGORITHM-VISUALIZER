@@ -72,4 +72,4 @@ You can deploy this project on platforms that support static front-end sites, su
 MIT (or specify your license here)
 
 ## Author
-**Sarthak Singh**
+**RISHIT ASTHANA**
